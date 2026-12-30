@@ -125,7 +125,7 @@ Tested on 100 episodes using the fixed trained environment.
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ushaharathi6-glitch/Deep_Reniforcement_Q-learning
 ```
 
 **2. Install dependencies**
