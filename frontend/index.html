@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartPath AI | Robot Navigation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h2>SmartPath AI</h2>
+        <span>A* Intelligent Pathfinding</span>
+    </header>
+
+    <main class="container">
+
+        
+<section class="heading hero">
+
+    <div class="hero-content">
+        <span class="welcome-tag">🚀 WELCOME TO THE ROBOTICS LAB</span>
+
+        <h1>Hey Explorer! 👋</h1>
+
+        <p>
+            Help our little robot find its way through the maze.
+            Build obstacles, discover paths and start exploring!
+        </p>
+
+        <div class="hero-tip">
+            💡 Your mission: Guide the robot safely to its destination!
+        </div>
+    </div>
+
+    <div class="hero-robot">
+        <div class="robot-circle">
+            🤖
+        </div>
+        <span>Ready for an adventure!</span>
+    </div>
+
+</section>
+
+
+        <section class="dashboard">
+
+            <div class="grid-panel">
+
+                <h2>Navigation Grid</h2>
+
+                <p class="instruction">
+                    Click any empty cell to add an obstacle.
+                    Click an obstacle to remove it.
+                </p>
+
+                <div class="legend">
+                    <span>🟢 Start</span>
+                    <span>🔴 Goal</span>
+                    <span>⬛ Obstacle</span>
+                    <span>🟡 Path</span>
+                    <span>🤖 Robot</span>
+                </div>
+
+                <div id="grid" class="grid"></div>
+                <div class="controls">
+                    <button id="findBtn">🔍 Find My Path</button>
+                    <button id="runBtn">🚀 Let's Move!</button>
+                    <button id="pauseBtn">⏸ Pause</button>
+                    <button id="clearBtn">🧹 Clear Obstacles</button>
+                    <button id="randomBtn">🎲 Random Maze</button>
+                    <button id="resetBtn">🔄 Reset</button>
+                </div>
+
+<div class="speed-control">
+    <label for="speedSlider">
+        🚀 Robot Speed:
+        <strong id="speedValue">Normal</strong>
+    </label>
+
+    <input
+        type="range"
+        id="speedSlider"
+        min="1"
+        max="3"
+        value="2"
+        step="1"
+    />
+
+    <div class="speed-labels">
+        <span>🐢 Slow</span>
+        <span>🚶 Normal</span>
+        <span>⚡ Fast</span>
+    </div>
+</div>
+
+
+
+                <p id="statusMessage">
+                    Add or remove obstacles and find a path.
+                </p>
+
+            </div>
+
+            <div class="analytics-panel">
+
+                <h2>Navigation Analytics</h2>
+
+                <div class="metric">
+                    <span>Path Distance</span>
+                    <strong id="distance">0</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Explored Nodes</span>
+                    <strong id="visitedNodes">0</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Execution Time</span>
+                    <strong id="executionTime">0 ms</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Robot Position</span>
+                    <strong id="position">(0, 0)</strong>
+                </div>
+
+                <div class="metric">
+                    <span>Navigation Status</span>
+                    <strong id="navigationStatus">Idle</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
